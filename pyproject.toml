@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bm25lite"
+version = "0.1.0"
+description = "A small, persistable Okapi BM25 lexical search index for RAG — keyword retrieval done right, stdlib only (no rank_bm25, no Elasticsearch)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["bm25", "search", "retrieval", "rag", "ranking", "lexical", "llm"]
+dependencies = []
+
+[project.scripts]
+bm25lite = "bm25lite.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["bm25lite"]
