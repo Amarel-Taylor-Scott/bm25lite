@@ -1,0 +1,39 @@
+[
+  {
+    "expect": [
+      [
+        "kb-002",
+        1.7659858775048418
+      ]
+    ],
+    "inputs": {
+      "docs": {
+        "kb-001": "How to rotate an API key: open settings, generate a new key, then revoke the old key after all clients update.",
+        "kb-002": "Billing questions: invoices are issued monthly and can be downloaded from the billing page as PDF files.",
+        "kb-003": "If an API request returns 401, the key is missing or revoked; check the Authorization header and the key's expiry.",
+        "kb-004": "Team management: owners can invite members, assign roles, and remove seats from the team page."
+      },
+      "query": "invoice download billing"
+    },
+    "parameters": {}
+  },
+  {
+    "expect": [
+      [
+        "cassini",
+        2.0825826605043507
+      ]
+    ],
+    "inputs": {
+      "docs": {
+        "cassini": "the cassini probe studied saturn and its moons before its final plunge into the planet",
+        "hubble": "the hubble telescope observes distant galaxies from low earth orbit and needs periodic servicing",
+        "voyager": "the voyager space probe left the solar system carrying a golden record of earth sounds"
+      },
+      "query": "saturn moons"
+    },
+    "parameters": {
+      "use_stopwords": true
+    }
+  }
+]
