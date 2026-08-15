@@ -1,11 +1,5 @@
 [
   {
-    "expect": [
-      [
-        "kb-002",
-        1.7659858775048418
-      ]
-    ],
     "inputs": {
       "docs": {
         "kb-001": "How to rotate an API key: open settings, generate a new key, then revoke the old key after all clients update.",
@@ -15,15 +9,15 @@
       },
       "query": "invoice download billing"
     },
-    "parameters": {}
-  },
-  {
+    "parameters": {},
     "expect": [
       [
-        "cassini",
-        2.0825826605043507
+        "kb-002",
+        1.7659858775048418
       ]
-    ],
+    ]
+  },
+  {
     "inputs": {
       "docs": {
         "cassini": "the cassini probe studied saturn and its moons before its final plunge into the planet",
@@ -34,6 +28,12 @@
     },
     "parameters": {
       "use_stopwords": true
-    }
+    },
+    "expect": [
+      [
+        "cassini",
+        2.0825826605043507
+      ]
+    ]
   }
 ]

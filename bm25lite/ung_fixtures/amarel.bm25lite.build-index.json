@@ -1,175 +1,5 @@
 [
   {
-    "expect": {
-      "N": 3,
-      "b": 0.75,
-      "df": {
-        "a": 1,
-        "and": 2,
-        "before": 1,
-        "carrying": 1,
-        "cassini": 1,
-        "distant": 1,
-        "earth": 2,
-        "final": 1,
-        "from": 1,
-        "galaxies": 1,
-        "golden": 1,
-        "hubble": 1,
-        "into": 1,
-        "its": 1,
-        "left": 1,
-        "low": 1,
-        "moons": 1,
-        "needs": 1,
-        "observes": 1,
-        "of": 1,
-        "orbit": 1,
-        "periodic": 1,
-        "planet": 1,
-        "plunge": 1,
-        "probe": 2,
-        "record": 1,
-        "saturn": 1,
-        "servicing": 1,
-        "solar": 1,
-        "sounds": 1,
-        "space": 1,
-        "studied": 1,
-        "system": 1,
-        "telescope": 1,
-        "the": 3,
-        "voyager": 1
-      },
-      "doc_ids": [
-        "voyager",
-        "cassini",
-        "hubble"
-      ],
-      "doc_len": [
-        15,
-        15,
-        14
-      ],
-      "k1": 1.5,
-      "postings": {
-        "a": {
-          "0": 1
-        },
-        "and": {
-          "1": 1,
-          "2": 1
-        },
-        "before": {
-          "1": 1
-        },
-        "carrying": {
-          "0": 1
-        },
-        "cassini": {
-          "1": 1
-        },
-        "distant": {
-          "2": 1
-        },
-        "earth": {
-          "0": 1,
-          "2": 1
-        },
-        "final": {
-          "1": 1
-        },
-        "from": {
-          "2": 1
-        },
-        "galaxies": {
-          "2": 1
-        },
-        "golden": {
-          "0": 1
-        },
-        "hubble": {
-          "2": 1
-        },
-        "into": {
-          "1": 1
-        },
-        "its": {
-          "1": 2
-        },
-        "left": {
-          "0": 1
-        },
-        "low": {
-          "2": 1
-        },
-        "moons": {
-          "1": 1
-        },
-        "needs": {
-          "2": 1
-        },
-        "observes": {
-          "2": 1
-        },
-        "of": {
-          "0": 1
-        },
-        "orbit": {
-          "2": 1
-        },
-        "periodic": {
-          "2": 1
-        },
-        "planet": {
-          "1": 1
-        },
-        "plunge": {
-          "1": 1
-        },
-        "probe": {
-          "0": 1,
-          "1": 1
-        },
-        "record": {
-          "0": 1
-        },
-        "saturn": {
-          "1": 1
-        },
-        "servicing": {
-          "2": 1
-        },
-        "solar": {
-          "0": 1
-        },
-        "sounds": {
-          "0": 1
-        },
-        "space": {
-          "0": 1
-        },
-        "studied": {
-          "1": 1
-        },
-        "system": {
-          "0": 1
-        },
-        "telescope": {
-          "2": 1
-        },
-        "the": {
-          "0": 2,
-          "1": 2,
-          "2": 1
-        },
-        "voyager": {
-          "0": 1
-        }
-      },
-      "stopwords": null,
-      "total_len": 44
-    },
     "inputs": {
       "docs": {
         "cassini": "the cassini probe studied saturn and its moons before its final plunge into the planet",
@@ -177,50 +7,193 @@
         "voyager": "the voyager space probe left the solar system carrying a golden record of earth sounds"
       }
     },
-    "parameters": {}
-  },
-  {
+    "parameters": {},
     "expect": {
-      "N": 2,
-      "b": 0.5,
-      "df": {
-        "cat": 2,
-        "chased": 1,
-        "mat": 1,
-        "sat": 1,
-        "tree": 1,
-        "up": 1
-      },
+      "k1": 1.5,
+      "b": 0.75,
+      "stopwords": null,
       "doc_ids": [
-        "a",
-        "b"
+        "cassini",
+        "hubble",
+        "voyager"
       ],
       "doc_len": [
-        3,
-        5
+        15,
+        14,
+        15
       ],
-      "k1": 1.2,
+      "df": {
+        "the": 3,
+        "cassini": 1,
+        "probe": 2,
+        "studied": 1,
+        "saturn": 1,
+        "and": 2,
+        "its": 1,
+        "moons": 1,
+        "before": 1,
+        "final": 1,
+        "plunge": 1,
+        "into": 1,
+        "planet": 1,
+        "hubble": 1,
+        "telescope": 1,
+        "observes": 1,
+        "distant": 1,
+        "galaxies": 1,
+        "from": 1,
+        "low": 1,
+        "earth": 2,
+        "orbit": 1,
+        "needs": 1,
+        "periodic": 1,
+        "servicing": 1,
+        "voyager": 1,
+        "space": 1,
+        "left": 1,
+        "solar": 1,
+        "system": 1,
+        "carrying": 1,
+        "a": 1,
+        "golden": 1,
+        "record": 1,
+        "of": 1,
+        "sounds": 1
+      },
       "postings": {
-        "cat": {
+        "the": {
+          "0": 2,
+          "1": 1,
+          "2": 2
+        },
+        "cassini": {
+          "0": 1
+        },
+        "probe": {
           "0": 1,
-          "1": 2
+          "2": 1
         },
-        "chased": {
-          "1": 1
-        },
-        "mat": {
+        "studied": {
           "0": 1
         },
-        "sat": {
+        "saturn": {
           "0": 1
         },
-        "tree": {
+        "and": {
+          "0": 1,
           "1": 1
         },
-        "up": {
+        "its": {
+          "0": 2
+        },
+        "moons": {
+          "0": 1
+        },
+        "before": {
+          "0": 1
+        },
+        "final": {
+          "0": 1
+        },
+        "plunge": {
+          "0": 1
+        },
+        "into": {
+          "0": 1
+        },
+        "planet": {
+          "0": 1
+        },
+        "hubble": {
           "1": 1
+        },
+        "telescope": {
+          "1": 1
+        },
+        "observes": {
+          "1": 1
+        },
+        "distant": {
+          "1": 1
+        },
+        "galaxies": {
+          "1": 1
+        },
+        "from": {
+          "1": 1
+        },
+        "low": {
+          "1": 1
+        },
+        "earth": {
+          "1": 1,
+          "2": 1
+        },
+        "orbit": {
+          "1": 1
+        },
+        "needs": {
+          "1": 1
+        },
+        "periodic": {
+          "1": 1
+        },
+        "servicing": {
+          "1": 1
+        },
+        "voyager": {
+          "2": 1
+        },
+        "space": {
+          "2": 1
+        },
+        "left": {
+          "2": 1
+        },
+        "solar": {
+          "2": 1
+        },
+        "system": {
+          "2": 1
+        },
+        "carrying": {
+          "2": 1
+        },
+        "a": {
+          "2": 1
+        },
+        "golden": {
+          "2": 1
+        },
+        "record": {
+          "2": 1
+        },
+        "of": {
+          "2": 1
+        },
+        "sounds": {
+          "2": 1
         }
       },
+      "N": 3,
+      "total_len": 44
+    }
+  },
+  {
+    "inputs": {
+      "docs": {
+        "a": "the cat sat on the mat",
+        "b": "the cat chased the cat up the tree"
+      }
+    },
+    "parameters": {
+      "b": 0.5,
+      "k1": 1.2,
+      "use_stopwords": true
+    },
+    "expect": {
+      "k1": 1.2,
+      "b": 0.5,
       "stopwords": [
         "a",
         "about",
@@ -310,18 +283,45 @@
         "you",
         "your"
       ],
+      "doc_ids": [
+        "a",
+        "b"
+      ],
+      "doc_len": [
+        3,
+        5
+      ],
+      "df": {
+        "cat": 2,
+        "sat": 1,
+        "mat": 1,
+        "chased": 1,
+        "up": 1,
+        "tree": 1
+      },
+      "postings": {
+        "cat": {
+          "0": 1,
+          "1": 2
+        },
+        "sat": {
+          "0": 1
+        },
+        "mat": {
+          "0": 1
+        },
+        "chased": {
+          "1": 1
+        },
+        "up": {
+          "1": 1
+        },
+        "tree": {
+          "1": 1
+        }
+      },
+      "N": 2,
       "total_len": 8
-    },
-    "inputs": {
-      "docs": {
-        "a": "the cat sat on the mat",
-        "b": "the cat chased the cat up the tree"
-      }
-    },
-    "parameters": {
-      "b": 0.5,
-      "k1": 1.2,
-      "use_stopwords": true
     }
   }
 ]
