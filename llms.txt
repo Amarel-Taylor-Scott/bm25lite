@@ -1,0 +1,20 @@
+# bm25lite
+
+> Pure-stdlib, JSON-persistable Okapi BM25 lexical search index and CLI for deterministic keyword retrieval, hybrid RAG pipelines, and continuous 0-100 Analog Signal Strength grounding.
+
+## Core Documentation & Modules
+
+- [README.md](README.md): Python API, Okapi BM25 formula, JSON persistence, and CLI usage.
+- [SKILL.md](SKILL.md): Agent skill quickstart, continuous 0-100 Analog Signal Strength calibration notes, and guardrails.
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Foundational Okapi BM25 / IDF academic references and clean-room implementation notes.
+- [LICENSE](LICENSE): MIT License.
+- [bm25lite/index.py](bm25lite/index.py): `BM25` class (`add`, `index`, `search`, `save`, `load`).
+- [bm25lite/tokenize.py](bm25lite/tokenize.py): Deterministic alphanumeric/underscore tokenizer and `STOPWORDS`.
+- [bm25lite/cli.py](bm25lite/cli.py): Command-line interface (`bm25lite index`, `bm25lite search`).
+
+## Related Open-Core & Hosted Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based Analog 0-100 Confidence, Signal Strength, and Contention playgrounds.
+- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader): Evaluate organizational policy contention on continuous 0-100 epistemic scales.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing): Managed Analog Org Brain and Policy Contradiction Shield tiers.

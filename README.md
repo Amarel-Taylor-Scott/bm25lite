@@ -1,6 +1,6 @@
 # bm25lite
 
-> A small, **persistable** Okapi BM25 lexical search index — the keyword
+> A small, **persistable** Okapi BM25 lexical search index - the keyword
 > retrieval you reach for to add search to a RAG pipeline. **Stdlib only**: no
 > `rank_bm25`, no Elasticsearch, just `math`, `json`, and `re`.
 
@@ -22,11 +22,11 @@ BM25.load("index.json").search("cat")        # identical results, no re-indexing
 ```
 
 No dependencies. No network. No model call. Build once, persist to JSON, reload
-anywhere — a loaded index scores byte-for-byte the same as the one you saved.
+anywhere - a loaded index scores byte-for-byte the same as the one you saved.
 
 ## Why
 
-Dense/vector retrieval misses exact keywords — names, error codes, rare terms —
+Dense/vector retrieval misses exact keywords - names, error codes, rare terms -
 so BM25 is the lexical half of every serious RAG stack. The usual options are a
 heavy search server or `rank_bm25`, which holds the index in memory and **can't
 save it**: you re-tokenize the whole corpus on every process start. `bm25lite` is
@@ -96,4 +96,13 @@ bm25lite/
   cli.py        the `bm25lite` command (index, search)
 ```
 
-MIT. Stdlib only — no dependencies, no network, no API keys.
+MIT. Stdlib only - no dependencies, no network, no API keys.
+
+See [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md) for foundational information-retrieval references and clean-room implementation notes.
+
+## Related Open-Core & Hosted Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) - MIT pure-stdlib composable Analog `0-100` Epistemic Org Brain generator with `37+` CLI subcommands, bidirectional Markdown/Obsidian vault sync, and zero-dependency STDIO + HTTP `/mcp/v1` MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/) - Browser-based Analog `0-100` Confidence, Signal Strength, and Contention playgrounds.
+- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader) - Evaluate organizational policy contention and continuous `0-100` epistemic grounding.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing) - Managed Analog Org Brain and Policy Contradiction Shield tiers.
