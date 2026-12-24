@@ -1,0 +1,16 @@
+{"from": "github:Amarel-Taylor-Scott/bm25lite", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/README.md#api", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/README.md#cli", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/README.md#layout", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/README.md#related-open-core--hosted-ecosystem", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/README.md#scoring", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/README.md#why", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/SKILL.md", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/bm25lite", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/bm25lite/__init__.py", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/bm25lite/__main__.py", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/bm25lite/cli.py", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/bm25lite/index.py", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/bm25lite/tokenize.py", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/bm25lite/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/bm25lite/tests", "to": "github:Amarel-Taylor-Scott/bm25lite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
